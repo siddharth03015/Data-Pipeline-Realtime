@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+.airflow/
+airflow.db
+logs/
+
+postgres-data/
+spark-checkpoints/
